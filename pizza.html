@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8"
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pizza Order Form</title>
+</head>
+<body>
+   <h2>Personal Details</h2>
+   <form>
+      <label for="fullname">Full Name: </label>
+      <input type="text" id="fullname" name="fullname" minlength="5" maxlength="60">
+
+      <label for="fullname">Email Address: </label>
+      <input type="email" id="email" name="email">
+
+      <label for="phone">Phone Number: </label>
+      <input type="text" id="phone" name="phone" minlength="7" maxlength="11">
+
+      <label for="age">Age: </label>
+      <input type="text" id="age" name="age" pattern="[13-99]{}">
+
+   <h2>Pizza Size</h2>
+   <p>Choose Sizes: </p>
+   <input type="radio" id="small" name="sizes" value="small">
+   <label for="small">Small<label>
+
+   <input type="radio" id="medium" name="sizes" value="medium" checked>
+   <label for="medium">Medium<label>
+
+   <input type="radio" id="large" name="sizes" value="large">
+   <label for="large">Large<label>
+
+   <input type="radio" id="extralarge" name="sizes" value="extralarge">
+   <label for="extralarge">Extra Large<label><br><br>
+
+
+
+  <h2>Crust</h2>
+  <label for="crust">Crust Type</label>
+  <select id="crust">
+     <option selected disabled>-- Choose a crust --</option>     <!-- ### NEED FIXING--> DONE?
+     <option value="thin">Thin</option>
+     <option value="thick">Thick</option>
+     <option value="stuffed">Stuffed</option>
+     <option value="glutenfree">Gluten-Free</option>
+  </select><br><br>
+
+
+  <h2>Sauce</h2>
+  <label for="sauce">Choose Sauce</label>
+  <select id="sauce">
+     <label for="classic">Classic</label>
+     <optgroup name="classic">
+        <option value="tomato">Tomato</option>
+        <option value="garlicwhite">Garlic White</option>
+     </optgroup>
+     
+     <optgroup name="special">
+        <label for="special>Special</label>
+        <option value="pesto">Pesto</option>
+        <option value="barbercue">Barbecue</option>
+     </optgroup>
+  </select><br>
+
+
+
+
+  <h2>Toppings</h2>
+  <label for="toppings">Choose Toppings</label>
+  <select id="toppings">
+        <option value="cheese" checked disabled>Cheese</option>
+        <option value="pepperoni">Pepperoni</option>
+        <option value="mushrooms"> Mushrooms/option>
+        <option value="onions">Onions</option>
+        <option value="bellpepper">Bell Pepper</option>
+        <option value="olives">Olives</option>
+        <option value="bacon">Bacon/option>
+        <option value="pineapple">Pineapple</option>
+  </select><br>
+
+
+  <h2>Delivery</h2>
+  <label for="deliverymethod">Delivery Method</label><br>
+  <select id="deliverymethod">
+     <option value="homedelivery">Home Delivery</option>
+     <option value="storepickup">Store Pickup</option>
+  </select><br>
+
+  <label for="textarea">Message: </label><br>
+  <textarea id="textarea" rows="3" placeholder="Type..."></textarea>
+   
+  
+   </form>
+
+
+
+</body>
+
+</html>
